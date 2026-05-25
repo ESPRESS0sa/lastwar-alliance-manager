@@ -115,8 +115,7 @@ See [DEPLOYMENT.md](DEPLOYMENT.md) for full Docker production setup (with HTTPS 
 1. Navigate to the project directory and download dependencies:
 
 ```bash
-go mod download
-```
+.\alliance-manager.exe```
 
 2. Build and run:
 
